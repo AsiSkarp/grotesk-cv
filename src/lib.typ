@@ -70,7 +70,7 @@
   let color = metadata.layout.text.color.medium
   let include-icons = metadata.personal.include_icons
   table(
-    columns: if use-photo {(1fr, 1fr)} else {(1fr, 1fr, 1fr)},
+    columns: if use-photo {(2fr, 1fr)} else {(1fr, 1fr, 1fr)},
     stroke: none,
     ..info.pairs().map(((key, val)) => info-block-style(icons.at(key), info-value(val), color, include-icons))
   )
